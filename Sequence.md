@@ -373,7 +373,7 @@ sequenceDiagram
     클라이언트->>데이터베이스: 검색된 스트림 조회 요청
     데이터베이스-->>클라이언트: 검색된 스트림 목록 반환
 ```
-#스트림
+# 스트림
 ## getStreamByUserId
 ```mermaid
  sequenceDiagram
@@ -381,10 +381,3 @@ sequenceDiagram
     participant 데이터베이스
 ```
 
-#스트림
-## getStreamByUserId
-```mermaid
- sequenceDiagram
-   participant 클라이언트
-    participant 데이터베이스
-```
