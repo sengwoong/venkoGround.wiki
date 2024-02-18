@@ -1,14 +1,19 @@
 sequenceDiagram
-
+```
 mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
-    participant Client
-    participant Clerk/Next.js
-    participant Database
+sequenceDiagram;
+     Client->>+Clerk/Next.js: getSelf()
+    Clerk/Next.js->>+Clerk/Next.js: currentUser()
+    alt Authorized
+        Clerk/Next.js-->>-Client: self
+        Clerk/Next.js->>+Database: db.user.findUnique()
+        Database-->>-Clerk/Next.js: user
+        Clerk/Next.js-->>-Client: user
+    else Unauthorized
+        Clerk/Next.js--x Client: Error("Unauthorized")
+```
+
+
 
     Client->>+Clerk/Next.js: getSelf()
     Clerk/Next.js->>+Clerk/Next.js: currentUser()
