@@ -62,7 +62,7 @@ sequenceDiagram
 
 
 
-## isBlockedByUser
+## blockUser
 ```mermaid
 sequenceDiagram
     participant 클라이언트
@@ -72,11 +72,21 @@ sequenceDiagram
     클라이언트->>getSelf: getSelf() 호출
     getSelf->>데이터베이스: 사용자 정보 조회
     데이터베이스-->>getSelf: 사용자 정보 반환
-    alt 사용자 정보가 없는 경우
-        getSelf-->>클라이언트: User not found 에러 반환
-    else
-        클라이언트->>데이터베이스: 사용자 블록 정보 조회
-        데이터베이스-->>클라이언트: 블록 정보 반환
-        클라이언트->>클라이언트: 블록 정보에 따라 결과 반환
-    end
+    클라이언트->>데이터베이스: 사용자 블록 정보 생성
+    데이터베이스-->>클라이언트: 생성된 블록 정보 반환
+```
+
+
+## blockUser
+```mermaid
+sequenceDiagram
+    participant 클라이언트
+    participant getSelf
+    participant 데이터베이스
+
+    클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 사용자 정보 조회
+    데이터베이스-->>getSelf: 사용자 정보 반환
+    클라이언트->>데이터베이스: 사용자 블록 정보 생성
+    데이터베이스-->>클라이언트: 생성된 블록 정보 반환
 ```
