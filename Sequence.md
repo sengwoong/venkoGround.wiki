@@ -192,3 +192,158 @@ sequenceDiagram
         데이터베이스-->>클라이언트: 모든 스트림 리스트 반환
     end
 ```
+
+
+# 팔로우
+## getFollowedUsers
+```mermaid
+sequenceDiagram
+
+    클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 팔로우한 사용자들의 정보 조회
+    데이터베이스-->>클라이언트: 팔로우한 사용자들의 정보 반환
+
+```
+
+
+## isFollowingUser
+```mermaid
+sequenceDiagram
+
+    클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 특정 사용자를 팔로우 중인지 확인 요청
+    데이터베이스-->>클라이언트: 팔로우 중인지 여부 반환
+
+
+```
+
+## followUser
+```mermaid
+sequenceDiagram
+
+  
+    클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 특정 사용자를 팔로우 요청
+    데이터베이스-->>클라이언트: 팔로우 결과 반환
+
+
+```
+
+## followUser
+```mermaid
+sequenceDiagram
+
+    클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 특정 사용자를 언팔로우 요청
+    데이터베이스-->>클라이언트: 언팔로우 결과 반환
+```
+
+# 그룹
+
+## createGroup
+```mermaid
+sequenceDiagram
+  클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 새 그룹 생성 요청
+    데이터베이스-->>클라이언트: 새 그룹 생성 결과 반환
+```
+
+## requestToJoinGroup
+```mermaid
+sequenceDiagram
+클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 그룹 가입 요청 생성
+    데이터베이스-->>클라이언트: 가입 요청 결과 반환
+```
+
+
+
+## inviteToGroup
+```mermaid
+  클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 그룹 초대 메시지 생성
+    데이터베이스-->>클라이언트: 초대 메시지 전송 결과 반환
+```
+
+
+
+## acceptGroupRequestAndAddUserToGroup
+```mermaid
+     클라이언트->>데이터베이스: 그룹 가입 요청 수락 및 사용자 추가
+    데이터베이스-->>클라이언트: 결과 메시지 반환
+```
+
+
+
+## viewAllGroups
+```mermaid
+
+    클라이언트->>데이터베이스: 전체 그룹 조회 요청
+    데이터베이스-->>클라이언트: 전체 그룹 조회 결과 반환
+```
+
+
+
+
+
+## viewMyGroups
+```mermaid
+
+ 클라이언트->>데이터베이스: 나의 그룹 조회 요청
+    데이터베이스-->>클라이언트: 나의 그룹 조회 결과 반환
+```
+
+
+
+
+## removeUserFromGroup
+```mermaid
+
+    클라이언트->>데이터베이스: 그룹에서 사용자 강퇴 요청
+    데이터베이스-->>클라이언트: 강퇴 결과 메시지 반환
+```
+
+
+## leaveGroup
+```mermaid
+
+    클라이언트->>데이터베이스: 그룹 탈퇴 요청
+    데이터베이스-->>클라이언트: 탈퇴 결과 메시지 반환
+```
+
+## changeGroupLeader
+```mermaid
+
+     클라이언트->>데이터베이스: 그룹 파티장 변경 요청
+    데이터베이스-->>클라이언트: 파티장 변경 결과 메시지 반환
+```
+
+
+## deleteGroup
+```mermaid
+
+    클라이언트->>데이터베이스: 그룹 삭제 요청
+    데이터베이스-->>클라이언트: 삭제 결과 메시지 반환
+```
+
+
+## sendMessageToGroup
+```mermaid
+
+    클라이언트->>데이터베이스: 그룹에 메시지 전송 요청
+    데이터베이스-->>클라이언트: 전송 결과 메시지 반환
+```
