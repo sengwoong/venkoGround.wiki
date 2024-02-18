@@ -77,16 +77,29 @@ sequenceDiagram
 ```
 
 
-## blockUser
+## unblockUser
 ```mermaid
 sequenceDiagram
-    participant 클라이언트
-    participant getSelf
-    participant 데이터베이스
 
     클라이언트->>getSelf: getSelf() 호출
     getSelf->>데이터베이스: 사용자 정보 조회
     데이터베이스-->>getSelf: 사용자 정보 반환
-    클라이언트->>데이터베이스: 사용자 블록 정보 생성
-    데이터베이스-->>클라이언트: 생성된 블록 정보 반환
+    클라이언트->>데이터베이스: 사용자 블록 정보 삭제
+    데이터베이스-->>클라이언트: 삭제된 블록 정보 반환
+
+
+```
+
+
+## getBlockedUsers
+```mermaid
+sequenceDiagram
+
+    클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 사용자 정보 조회
+    데이터베이스-->>getSelf: 사용자 정보 반환
+    클라이언트->>데이터베이스: 차단된 사용자 목록 조회
+    데이터베이스-->>클라이언트: 차단된 사용자 목록 반환
+
+
 ```
