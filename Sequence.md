@@ -272,6 +272,7 @@ sequenceDiagram
 
 ## inviteToGroup
 ```mermaid
+sequenceDiagram
   클라이언트->>getSelf: getSelf() 호출
     getSelf->>데이터베이스: 현재 사용자 정보 조회
     데이터베이스-->>getSelf: 현재 사용자 정보 반환
@@ -283,6 +284,7 @@ sequenceDiagram
 
 ## acceptGroupRequestAndAddUserToGroup
 ```mermaid
+sequenceDiagram
      클라이언트->>데이터베이스: 그룹 가입 요청 수락 및 사용자 추가
     데이터베이스-->>클라이언트: 결과 메시지 반환
 ```
@@ -291,7 +293,7 @@ sequenceDiagram
 
 ## viewAllGroups
 ```mermaid
-
+sequenceDiagram
     클라이언트->>데이터베이스: 전체 그룹 조회 요청
     데이터베이스-->>클라이언트: 전체 그룹 조회 결과 반환
 ```
@@ -302,7 +304,7 @@ sequenceDiagram
 
 ## viewMyGroups
 ```mermaid
-
+sequenceDiagram
  클라이언트->>데이터베이스: 나의 그룹 조회 요청
     데이터베이스-->>클라이언트: 나의 그룹 조회 결과 반환
 ```
@@ -312,7 +314,7 @@ sequenceDiagram
 
 ## removeUserFromGroup
 ```mermaid
-
+sequenceDiagram
     클라이언트->>데이터베이스: 그룹에서 사용자 강퇴 요청
     데이터베이스-->>클라이언트: 강퇴 결과 메시지 반환
 ```
@@ -320,14 +322,14 @@ sequenceDiagram
 
 ## leaveGroup
 ```mermaid
-
+sequenceDiagram
     클라이언트->>데이터베이스: 그룹 탈퇴 요청
     데이터베이스-->>클라이언트: 탈퇴 결과 메시지 반환
 ```
 
 ## changeGroupLeader
 ```mermaid
-
+sequenceDiagram
      클라이언트->>데이터베이스: 그룹 파티장 변경 요청
     데이터베이스-->>클라이언트: 파티장 변경 결과 메시지 반환
 ```
@@ -335,7 +337,7 @@ sequenceDiagram
 
 ## deleteGroup
 ```mermaid
-
+sequenceDiagram
     클라이언트->>데이터베이스: 그룹 삭제 요청
     데이터베이스-->>클라이언트: 삭제 결과 메시지 반환
 ```
@@ -343,7 +345,46 @@ sequenceDiagram
 
 ## sendMessageToGroup
 ```mermaid
-
+sequenceDiagram
     클라이언트->>데이터베이스: 그룹에 메시지 전송 요청
     데이터베이스-->>클라이언트: 전송 결과 메시지 반환
+```
+
+# 추천
+## getRecommended
+
+```mermaid
+sequenceDiagram
+    클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 추천된 사용자 조회 요청
+    데이터베이스-->>클라이언트: 추천된 사용자 목록 반환
+```
+
+# 검색
+## getRecommended
+
+```mermaid
+ sequenceDiagram
+    클라이언트->>getSelf: getSelf() 호출
+    getSelf->>데이터베이스: 현재 사용자 정보 조회
+    데이터베이스-->>getSelf: 현재 사용자 정보 반환
+    클라이언트->>데이터베이스: 검색된 스트림 조회 요청
+    데이터베이스-->>클라이언트: 검색된 스트림 목록 반환
+```
+#스트림
+## getStreamByUserId
+```mermaid
+ sequenceDiagram
+   participant 클라이언트
+    participant 데이터베이스
+```
+
+#스트림
+## getStreamByUserId
+```mermaid
+ sequenceDiagram
+   participant 클라이언트
+    participant 데이터베이스
 ```
