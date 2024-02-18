@@ -1,3 +1,4 @@
+# 유저검색
 ```mermaid
 sequenceDiagram
     participant 클라이언트
@@ -18,7 +19,14 @@ sequenceDiagram
             데이터베이스->>클라이언트: 사용자 정보
         end
     end
-
+```
+# 닉네임 기반 유저검색
+```mermaid
+sequenceDiagram
+    participant 클라이언트
+    participant "@clerk/nextjs" as 클럭
+    participant "@/lib/db" as 데이터베이스
+    participant 사용자API
     클라이언트->>클럭: currentUser()
     클럭->>클라이언트: self (현재 사용자 정보)
     alt self가 null이거나 유저네임이 없는 경우
