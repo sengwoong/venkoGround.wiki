@@ -1,10 +1,6 @@
 # 유저검색
 ```mermaid
 sequenceDiagram
-    participant 클라이언트
-    participant "@clerk/nextjs" as 클럭
-    participant "@/lib/db" as 데이터베이스
-    participant 사용자API
 
     클라이언트->>클럭: currentUser()
     클럭->>클라이언트: self (현재 사용자 정보)
