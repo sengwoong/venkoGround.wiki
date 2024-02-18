@@ -1,18 +1,10 @@
+```
 sequenceDiagram
+    participant A
+    participant B
+    A->>B: 메시지 전송
+    B->>A: 응답 전송
 ```
-mermaid
-sequenceDiagram;
-     Client->>+Clerk/Next.js: getSelf()
-    Clerk/Next.js->>+Clerk/Next.js: currentUser()
-    alt Authorized
-        Clerk/Next.js-->>-Client: self
-        Clerk/Next.js->>+Database: db.user.findUnique()
-        Database-->>-Clerk/Next.js: user
-        Clerk/Next.js-->>-Client: user
-    else Unauthorized
-        Clerk/Next.js--x Client: Error("Unauthorized")
-```
-
 
 
     Client->>+Clerk/Next.js: getSelf()
