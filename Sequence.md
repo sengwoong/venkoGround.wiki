@@ -118,7 +118,7 @@ sequenceDiagram
     데이터베이스-->>클라이언트: 사용자가 속한 그룹의 보드 리스트 반환
 ```
 
-##getBoardsLeaderByUser 함수
+## getBoardsLeaderByUser
 
 ```mermaid
 sequenceDiagram
@@ -130,10 +130,11 @@ sequenceDiagram
     데이터베이스-->>클라이언트: 사용자가 리더인 보드 리스트 반환
 ```
 
-```mermaid
-sequenceDiagram
 
-##getAllBoardsWithSearch 함수
+
+
+## getAllBoardsWithSearch
+
 ```mermaid
 sequenceDiagram
 
