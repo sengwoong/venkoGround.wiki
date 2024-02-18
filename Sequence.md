@@ -1,4 +1,11 @@
 sequenceDiagram
+
+mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
     participant Client
     participant Clerk/Next.js
     participant Database
