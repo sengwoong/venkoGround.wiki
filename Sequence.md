@@ -107,6 +107,7 @@ sequenceDiagram
 # 보드
 
 ## getBoardsOfUserGroups 
+
 ```mermaid
 sequenceDiagram
 
@@ -117,13 +118,11 @@ sequenceDiagram
     데이터베이스-->>클라이언트: 사용자가 속한 그룹의 보드 리스트 반환
 ```
 
+##getBoardsLeaderByUser 함수
+
 ```mermaid
 sequenceDiagram
 
-##getBoardsLeaderByUser 함수
-mermaid
-Copy code
-sequenceDiagram
     participant 클라이언트
     participant 데이터베이스
 
@@ -138,9 +137,6 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
 
-    participant 클라이언트
-    participant 데이터베이스
-
     클라이언트->>데이터베이스: 검색어를 포함하는 모든 보드 조회
     데이터베이스-->>클라이언트: 검색어를 포함하는 모든 보드 리스트 반환
 ```
@@ -148,9 +144,6 @@ sequenceDiagram
 ## deleteBoard 
 ```mermaid
 sequenceDiagram
-sequenceDiagram
-    participant 클라이언트
-    participant 데이터베이스
 
     클라이언트->>데이터베이스: 보드 삭제 요청
     데이터베이스-->>클라이언트: 보드 삭제 결과 반환
@@ -159,9 +152,6 @@ sequenceDiagram
 ## addBoardToGroup
 ```mermaid
 sequenceDiagram
-sequenceDiagram
-    participant 클라이언트
-    participant 데이터베이스
 
     클라이언트->>데이터베이스: 그룹에 보드 추가 요청
     데이터베이스-->>클라이언트: 보드 추가 결과 반환
@@ -170,8 +160,7 @@ sequenceDiagram
 ## updateBoard
 ```mermaid
 sequenceDiagram
-    participant 클라이언트
-    participant 데이터베이스
+
 
     클라이언트->>데이터베이스: 보드 수정 요청
     데이터베이스-->>클라이언트: 보드 수정 결과 반환
@@ -180,8 +169,7 @@ sequenceDiagram
 ## isBoardInUserGroup
 ```mermaid
 sequenceDiagram
-    participant 클라이언트
-    participant 데이터베이스
+
 
     클라이언트->>데이터베이스: 보드가 특정 유저의 그룹에 속해 있는지 확인 요청
     데이터베이스-->>클라이언트: 보드의 소속 그룹 확인 결과 반환
