@@ -1,12 +1,14 @@
 ```
 sequenceDiagram
-    participant A
-    participant B
-    A->>B: 메시지 전송
-    B->>A: 응답 전송
+Alice->>John: Hello John, how are you?
+loop Healthcheck
+    John->>John: Fight against hypochondria
+end
+Note right of John: Rational thoughts!
+John-->>Alice: Great!
+John->>Bob: How about you?
+Bob-->>John: Jolly good!
 ```
-
-
     Client->>+Clerk/Next.js: getSelf()
     Clerk/Next.js->>+Clerk/Next.js: currentUser()
     alt Authorized
