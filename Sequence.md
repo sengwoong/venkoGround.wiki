@@ -1,5 +1,5 @@
 ```
-sequenceDiagram;
+sequenceDiagram
     participant 클라이언트
     participant "@clerk/nextjs" as 클럭
     participant "@/lib/db" as 데이터베이스
