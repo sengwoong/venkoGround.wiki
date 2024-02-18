@@ -1,4 +1,3 @@
-```
 sequenceDiagram
 Alice->>John: Hello John, how are you?
 loop Healthcheck
@@ -7,8 +6,10 @@ end
 Note right of John: Rational thoughts!
 John-->>Alice: Great!
 John->>Bob: How about you?
-Bob-->>John: Jolly good!
-```
+Bob-->>John: Jolly good!n: Jolly good!
+
+
+
     Client->>+Clerk/Next.js: getSelf()
     Clerk/Next.js->>+Clerk/Next.js: currentUser()
     alt Authorized
