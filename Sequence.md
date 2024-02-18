@@ -34,4 +34,5 @@ sequenceDiagram
             데이터베이스->>클라이언트: 사용자 정보
         end
     end
+
 ```
