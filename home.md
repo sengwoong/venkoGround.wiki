@@ -30,8 +30,11 @@
 
 스티리밍 키값을 받아서 서버에 배포합니다.
 obs 에 연결하여 사용합니다.
+
 ![스크린샷 2024-02-19 오전 10 04 14](https://github.com/sengwoong/venkoGround/assets/92924243/92040007-3d0d-4c1b-9e14-db76947a6d94)
+
 obs 키값을 세팅합니다.
+
 ![스크린샷 2024-02-19 오전 10 04 31](https://github.com/sengwoong/venkoGround/assets/92924243/78df45f3-88bc-4cbb-bc7f-2fa270729f16)
 
 채팅모드를 설정 합니다.
@@ -41,7 +44,10 @@ obs 키값을 세팅합니다.
 방송 과 라이브 채팅은 livekit에서 가져옵니다.
 
 ![스크린샷 2024-02-19 오전 10 05 59](https://github.com/sengwoong/venkoGround/assets/92924243/ccf8037c-902c-490c-8def-beb3916364f7)
+
 관리자 페이지 입니다.
 
 
 ![스크린샷 2024-02-19 오전 10 06 17](https://github.com/sengwoong/venkoGround/assets/92924243/33c3f11e-4fde-49d4-8da8-27d8d660e297)
+
+검색 페이지 입니다.
